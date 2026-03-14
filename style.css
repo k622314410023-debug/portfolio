@@ -1,0 +1,226 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* BODY */
+body{
+background:#ffe5ec;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#ff4d6d;
+padding:20px 60px;
+}
+
+.logo{
+color:white;
+font-size:32px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+/* HERO */
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.avatar{
+width:300px;
+height:300px;
+border-radius:50%;
+object-fit:cover;
+border:6px solid #ff4d6d;
+margin-bottom:25px;
+}
+
+/* SECTION TITLE */
+.section-title{
+text-align:center;
+font-size:34px;
+font-weight:700;
+letter-spacing:2px;
+margin-bottom:40px;
+}
+
+/* ABOUT SECTION */
+.about{
+background:#ff4d6d;
+color:white;
+padding:80px 40px;
+
+border:4px solid white;
+border-radius:30px;
+margin:60px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.about p{
+max-width:800px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* EXPERIENCE */
+.experiences-container{
+display:flex;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.experience{
+text-align:center;
+}
+
+.experience img{
+width:220px;
+height:180px;
+object-fit:cover;
+border-radius:15px;
+display:block;
+margin:auto;
+}
+
+.year-badge{
+display:inline-block;
+margin-top:10px;
+background:#ff4d6d;
+color:white;
+padding:8px 20px;
+border-radius:25px;
+font-weight:600;
+}
+/* SKILLS SECTION */
+.skills-container{
+display:flex;
+justify-content:center;
+gap:80px;
+flex-wrap:wrap;
+}
+
+.skill{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.skill img{
+width:200px;
+height:200px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.skill-badge{
+margin-top:15px;
+padding:10px 25px;
+background:#ff4d6d;
+color:white;
+border-radius:30px;
+font-size:18px;
+font-weight:bold;
+}
+/* SKILLS GRID */
+.skills-container{
+display:flex;
+justify-content:center;
+gap:80px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+/* SKILL CARD */
+.skill{
+text-align:center;
+}
+
+.skill img{
+width:200px;
+height:200px;
+object-fit:cover;
+border-radius:20px;
+transition:0.3s;
+}
+
+.skill img:hover{
+transform:scale(1.05);
+}
+
+/* SKILL BADGE */
+.skill-badge{
+display:inline-block;
+margin-top:15px;
+padding:10px 25px;
+background:#ff4d6d;
+color:white;
+border-radius:30px;
+font-size:18px;
+font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+background:#ff4d6d;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+.contact{
+text-align:center;
+padding:60px 20px;
+}
+
+.section-title{
+display:inline-block;
+background:#ff4d6d;
+color:white;
+padding:12px 35px;
+border-radius:30px;
+font-size:34px;
+font-weight:700;
+letter-spacing:2px;
+margin-bottom:40px;
+}
+.section-title{
+display:block;
+width:fit-content;
+margin:0 auto 40px auto;
+background:#ff4d6d;
+color:white;
+padding:12px 35px;
+border-radius:30px;
+font-size:34px;
+font-weight:700;
+letter-spacing:2px;
+}
+
+.year-badge{
+margin-bottom:40px;
+}
+.contact{
+text-align:center;
+padding:60px 20px;
+border-top:2px solid #ff4d6d;
+margin-top:60px;
+}
